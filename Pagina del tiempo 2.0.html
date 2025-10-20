@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DojoWeather</title>
+    <link rel="stylesheet" href="/Tiempo/static/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>DojoWeather</h1>
+        <nav>
+            <ul>
+                <li onclick="loadWeather('Burbank')">Burbank</li>
+                <li onclick="loadWeather('Chicago')">Chicago</li>
+                <li onclick="loadWeather('Dallas')">Dallas</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>San Jose</h2>
+<div class="location-temp">
+    <div class="temp-select">
+        <label for="temp">Show temperature in </label>
+        <select id="temp" onchange="convertTemps(this)">
+            <option value="C">°C</option>
+            <option value="F">°F</option>
+        </select>
+    </div>
+    <h2>San Jose</h2>
+</div>
+
+        <section class="forecast">
+            <div class="day">
+                <h3>Today</h3>
+                <img src="/Tiempo/resources/image/Lluvia.png" alt="rain">
+                <p>some rain</p>
+                <div class="temps">
+                    <span class="high">24°</span> /
+                    <span class="low">18°</span>
+                </div>
+            </div>
+
+            <div class="day">
+                <h3>Tomorrow</h3>
+                <img src="/Tiempo/resources/image/Sol.png" alt="sun">
+                <p>some sun</p>
+                <div class="temps">
+                    <span class="high">27°</span> /
+                    <span class="low">19°</span>
+                </div>
+            </div>
+
+            <div class="day">
+                <h3>Friday</h3>
+                <img src="/Tiempo/resources/image/Nube.png" alt="clouds">
+                <p>some clouds</p>
+                <div class="temps">
+                    <span class="high">21°</span> /
+                    <span class="low">16°</span>
+                </div>
+            </div>
+
+            <div class="day">
+                <h3>Saturday</h3>
+                <img src="/Tiempo/resources/image/Sol.png" alt="sun">
+                <p>some sun</p>
+                <div class="temps">
+                    <span class="high">26°</span> /
+                    <span class="low">21°</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<div class="cookie-banner" id="cookie">
+    <img src="/Tiempo/resources/image/Galleta.png" alt="Cookie icon" class="cookie-img">
+    <div class="cookie-text">
+        <p><strong>Stop! Cookie time</strong><br>
+        We use cookies (sadly not the edible ones) to personalize content and ads, provide social media features, and analyze our traffic.
+        <a href="#">Read more...</a></p>
+    </div>
+    <button onclick="acceptCookies()">I Accept</button>
+</div>
+
+    <script src="/Tiempo/static/css/js/script.js"></script>
+</body>
+</html>
